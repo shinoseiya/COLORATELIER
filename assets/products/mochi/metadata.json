@@ -1,1 +1,1 @@
-{"id":"mochi","regions":["body","swirl","star"],"units":"m","front":"+Z","origin":"base","generator":"tools/models.mjs"}
+{"id":"mochi","regions":["body","swirl","star","leafL","leafR"],"units":"m","front":"+Z","origin":"base","generator":"tools/models.mjs"}

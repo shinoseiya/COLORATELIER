@@ -1,1 +1,1 @@
-{"id":"souffle","regions":["cake","cream","top"],"units":"m","front":"+Z","origin":"base","generator":"tools/models.mjs"}
+{"id":"souffle","regions":["cake","cream","top","berry","seal"],"units":"m","front":"+Z","origin":"base","generator":"tools/models.mjs"}

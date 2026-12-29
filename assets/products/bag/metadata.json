@@ -1,1 +1,1 @@
-{"id":"bag","regions":["body","flap","clasp"],"units":"m","front":"+Z","origin":"base","generator":"tools/models.mjs"}
+{"id":"bag","regions":["body","flap","handle","clasp","studs"],"units":"m","front":"+Z","origin":"base","generator":"tools/models.mjs"}

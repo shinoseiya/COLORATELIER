@@ -1,1 +1,1 @@
-{"id":"paw","regions":["body","pads","charm"],"units":"m","front":"+Z","origin":"base","generator":"tools/models.mjs"}
+{"id":"paw","regions":["body","pads","toe0","toe1","toe2","toe3","charm"],"units":"m","front":"+Z","origin":"base","generator":"tools/models.mjs"}
