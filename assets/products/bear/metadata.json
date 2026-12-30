@@ -1,1 +1,1 @@
-{"id":"bear","regions":["body","head","ears","feet","nose","ribbon"],"units":"m","front":"+Z","origin":"base","generator":"tools/models.mjs"}
+{"id":"bear","regions":["body","head","ears","feet","nose","ribbon","eyes"],"units":"m","front":"+Z","origin":"base","generator":"tools/models.mjs"}
